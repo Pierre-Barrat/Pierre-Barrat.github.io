@@ -127,3 +127,28 @@ if (!reduced && window.matchMedia && window.matchMedia('(hover: hover)').matches
   });
   render();
 })();
+
+// Veille : affiche les articles de veille.json (mis à jour par le flux RSS)
+(function () {
+  var list = document.getElementById('veille-list');
+  if (!list) return;
+  fetch('veille.json', { cache: 'no-cache' }).then(function (r) {
+    return r.ok ? r.json() : null;
+  }).then(function (data) {
+    if (!data || !data.items || !data.items.length) return;
+    list.textContent = '';
+    data.items.slice(0, 12).forEach(function (it) {
+      if (!/^https?:\/\//i.test(it.url || '')) return;
+      var li = document.createElement('li'); li.className = 'tile veille-item';
+      var a = document.createElement('a'); a.href = it.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      var h = document.createElement('h3'); h.textContent = it.title || it.url;
+      var m = document.createElement('p'); m.className = 'veille-meta';
+      var d = it.date ? new Date(it.date) : null;
+      m.textContent = (it.source || '') + (d && !isNaN(d) ? ' · ' + d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
+      a.appendChild(h); a.appendChild(m); li.appendChild(a); list.appendChild(li);
+    });
+    var u = document.getElementById('veille-update');
+    var g = data.updated ? new Date(data.updated) : null;
+    if (u && g && !isNaN(g)) { u.textContent = 'Dernière mise à jour : ' + g.toLocaleDateString('fr-FR'); u.hidden = false; }
+  }).catch(function () {});
+})();

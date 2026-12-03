@@ -175,7 +175,7 @@
             </li>
             <li>
               <h3>Fiabiliser et accélérer la collecte</h3>
-              <p>Mesure du temps passé par VM et par appel, puis correction de l'ordre de traitement des résultats parallèles, de l'affichage en double et de la répétition de la tâche planifiée. Le détail de chaque problème est dans la section « Difficultés rencontrées ».</p>
+              <p>Mesure du temps passé par VM et par appel, puis correction de l'ordre de traitement des résultats parallèles. Le détail de chaque problème est dans la section « Difficultés rencontrées ».</p>
             </li>
             <li>
               <h3>Construire l'interface</h3>
@@ -213,10 +213,6 @@
             <div>
               <dt>Résultats parallèles traités dans le mauvais ordre</dt>
               <dd>Remplacement de <code>EndInvoke()</code> par <code>WaitHandle.WaitAny()</code> pour récupérer chaque résultat dès qu'il est prêt.</dd>
-            </div>
-            <div>
-              <dt>Messages affichés en double</dt>
-              <dd>La cause était le passage de <code>$Host</code> au constructeur du runspace pool.</dd>
             </div>
             <div>
               <dt>Tâche planifiée qui ne se répétait pas</dt>
