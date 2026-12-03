@@ -4,11 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dashboard de gestion de cluster Hyper-V, Pierre Barrat</title>
-  <meta name="description" content="Interface web PHP/IIS pour superviser et piloter les machines virtuelles d'un cluster Hyper-V, avec un script de collecte PowerShell.">
+  <meta name="description" content="Interface web PHP/IIS pour superviser et piloter les machines virtuelles d'un cluster Hyper-V, avec un script de collecte PowerShell. Démonstration interactive et étapes de réalisation.">
   <meta name="theme-color" content="#F2F5F8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0C1621" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0A121C" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,17 +24,28 @@
         <li><a href="index.html#skills">Compétences</a></li>
         <li><a href="projects.html" aria-current="page">Projets</a></li>
         <li><a href="index.html#veille">Veille</a></li>
+        <li><a href="synthese.html">Synthèse</a></li>
         <li><a href="index.html#contact">Contact</a></li>
+        <li data-cv hidden>
+          <a class="btn-nav" href="cv.pdf" download="CV-Pierre-Barrat.pdf">
+            CV
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+          </a>
+        </li>
       </ul>
     </div>
   </header>
 
   <main id="main">
-    <div class="wrap page-head">
-      <a class="back" href="projects.html">Retour aux projets</a>
-      <h1>Dashboard de gestion de cluster Hyper-V</h1>
-      <p class="lead">Une interface web pour voir en un coup d'œil l'état des machines virtuelles du cluster et les piloter à distance.</p>
-      <p class="stack">PowerShell, runspace pool, PHP, IIS, Hyper-V, JSON, tâche planifiée, bcrypt</p>
+    <div class="wrap" style="padding-top:16px">
+      <div class="panel page-panel">
+        <a class="back" href="projects.html">Retour aux projets</a>
+        <h1>Dashboard de gestion de cluster Hyper-V</h1>
+        <p class="lead">Une interface web pour voir en un coup d'œil l'état des machines virtuelles du cluster et les piloter à distance.</p>
+        <ul class="tags">
+          <li>PowerShell</li><li>Runspace pool</li><li>PHP</li><li>IIS</li><li>Hyper-V</li><li>JSON</li><li>Tâche planifiée</li>
+        </ul>
+      </div>
     </div>
 
     <div class="wrap doc">
@@ -42,9 +54,10 @@
         <ul>
           <li><a href="#contexte">Contexte</a></li>
           <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+          <li><a href="#demo">Démonstration</a></li>
           <li><a href="#architecture">Architecture</a></li>
+          <li><a href="#realisation">Réalisation</a></li>
           <li><a href="#difficultes">Difficultés</a></li>
-          <li><a href="#choix">Choix techniques</a></li>
           <li><a href="#livrables">Livrables</a></li>
         </ul>
       </nav>
@@ -64,8 +77,71 @@
             <li>État de chaque serveur calculé dynamiquement à partir des métriques.</li>
             <li>Recommandation du serveur le plus adapté pour démarrer une VM, grâce à un score pondéré (CPU libre, RAM libre, vCPU).</li>
             <li>Démarrage et arrêt d'une VM depuis l'interface.</li>
-            <li>Accès protégé par une authentification à compte unique, sur le réseau interne (mot de passe haché avec bcrypt).</li>
+            <li>Accès protégé par une authentification à compte unique, sur le réseau interne.</li>
           </ul>
+        </section>
+
+        <section id="demo">
+          <h2>Démonstration</h2>
+          <p>Cette maquette reproduit le principe du dashboard. Démarrez ou arrêtez une machine : la charge des nœuds est recalculée et le serveur recommandé change.</p>
+          <div class="panel demo-stage">
+            <div class="demo" role="group" aria-label="Démonstration interactive : démarrer et arrêter des machines virtuelles">
+              <div class="demo-bar"><span>Cluster Hyper-V</span><span class="demo-tag">démo</span></div>
+
+              <div class="demo-nodes">
+                <div class="dn" style="--w:0.60">
+                  <b>Nœud 1</b>
+                  <div class="meter"><i></i></div>
+                  <div class="dn-foot"><span class="dn-pct">60&nbsp;%</span><em class="reco" hidden>Recommandé</em></div>
+                </div>
+                <div class="dn" style="--w:0.26">
+                  <b>Nœud 2</b>
+                  <div class="meter"><i></i></div>
+                  <div class="dn-foot"><span class="dn-pct">26&nbsp;%</span><em class="reco" hidden>Recommandé</em></div>
+                </div>
+                <div class="dn" style="--w:0.22">
+                  <b>Nœud 3</b>
+                  <div class="meter"><i></i></div>
+                  <div class="dn-foot"><span class="dn-pct">22&nbsp;%</span><em class="reco">Recommandé</em></div>
+                </div>
+              </div>
+
+              <ul class="demo-vms">
+                <li class="vm" data-node="0" data-w="18" data-state="on" style="--i:0">
+                  <span class="vm-name">srv-web-01<small>Nœud 1</small></span>
+                  <span class="vm-state">En marche</span>
+                  <button type="button" aria-label="Arrêter srv-web-01">Arrêter</button>
+                </li>
+                <li class="vm" data-node="0" data-w="30" data-state="on" style="--i:1">
+                  <span class="vm-name">srv-bdd-01<small>Nœud 1</small></span>
+                  <span class="vm-state">En marche</span>
+                  <button type="button" aria-label="Arrêter srv-bdd-01">Arrêter</button>
+                </li>
+                <li class="vm" data-node="1" data-w="14" data-state="on" style="--i:2">
+                  <span class="vm-name">srv-fichiers<small>Nœud 2</small></span>
+                  <span class="vm-state">En marche</span>
+                  <button type="button" aria-label="Arrêter srv-fichiers">Arrêter</button>
+                </li>
+                <li class="vm" data-node="1" data-w="22" data-state="off" style="--i:3">
+                  <span class="vm-name">srv-sauvegarde<small>Nœud 2</small></span>
+                  <span class="vm-state">Arrêtée</span>
+                  <button type="button" aria-label="Démarrer srv-sauvegarde">Démarrer</button>
+                </li>
+                <li class="vm" data-node="2" data-w="10" data-state="on" style="--i:4">
+                  <span class="vm-name">srv-test-03<small>Nœud 3</small></span>
+                  <span class="vm-state">En marche</span>
+                  <button type="button" aria-label="Arrêter srv-test-03">Arrêter</button>
+                </li>
+                <li class="vm" data-node="2" data-w="26" data-state="off" style="--i:5">
+                  <span class="vm-name">srv-messagerie<small>Nœud 3</small></span>
+                  <span class="vm-state">Arrêtée</span>
+                  <button type="button" aria-label="Démarrer srv-messagerie">Démarrer</button>
+                </li>
+              </ul>
+              <p class="demo-count" aria-live="polite">4 machines en marche sur 6</p>
+            </div>
+          </div>
+          <p class="demo-note">Les noms des machines et les valeurs sont fictifs : c'est une démonstration, pas une capture du vrai dashboard.</p>
         </section>
 
         <section id="architecture">
@@ -82,6 +158,49 @@
             <li><strong>Communication&nbsp;:</strong> un dossier réseau partagé sert de couche d'échange. PowerShell écrit les données en JSON, PHP les lit.</li>
             <li><strong>Actions&nbsp;:</strong> un clic sur «&nbsp;démarrer&nbsp;» ou «&nbsp;arrêter&nbsp;» dépose une demande dans <code>queue.json</code> (champ <code>action</code>), traitée par le script PowerShell.</li>
           </ul>
+        </section>
+
+        <section id="realisation">
+          <h2>Réalisation, étape par étape</h2>
+          <p>Le projet a été construit de façon itérative, avec des corrections au fil des essais.</p>
+          <ol class="steps">
+            <li>
+              <h3>Définir le besoin et choisir une première approche</h3>
+              <p>Point de départ : une seule page pour voir et piloter les VM de tous les nœuds. J'ai d'abord conçu le dashboard autour d'un serveur web écrit en PowerShell (Pode), puis je suis passé à PHP sur IIS, qui appelle PowerShell à la demande à chaque clic sur un bouton.</p>
+            </li>
+            <li>
+              <h3>Collecter l'état du cluster</h3>
+              <p>Écriture du script <code>Get-VmdashboardDataV2.ps1</code> : il interroge chaque nœud à distance avec <code>-ComputerName</code>, récupère les métriques des VM et les écrit en JSON dans un dossier réseau partagé, que PHP lit ensuite. Il s'exécute en tâche planifiée.</p>
+              <p>Pour ne pas interroger les nœuds un par un, la collecte est parallélisée avec un runspace pool.</p>
+            </li>
+            <li>
+              <h3>Fiabiliser et accélérer la collecte</h3>
+              <p>Mesure du temps passé par VM et par appel, puis correction de l'ordre de traitement des résultats parallèles, de l'affichage en double et de la répétition de la tâche planifiée. Le détail de chaque problème est dans la section « Difficultés rencontrées ».</p>
+            </li>
+            <li>
+              <h3>Construire l'interface</h3>
+              <p>Interface PHP servie par IIS :</p>
+              <ul>
+                <li>tableau des VM à défilement, avec en-tête fixe ;</li>
+                <li>état de chaque serveur calculé à partir des métriques ;</li>
+                <li>affichage dynamique de la mémoire ;</li>
+                <li>sélection d'une seule VM à la fois ;</li>
+                <li>score de recommandation qui pondère le CPU libre, la RAM libre et les vCPU pour proposer le serveur où démarrer.</li>
+              </ul>
+            </li>
+            <li>
+              <h3>Piloter les VM depuis l'interface</h3>
+              <p>Un clic dépose une demande dans <code>queue.json</code>, avec un champ <code>action</code> (démarrer ou arrêter), que le script PowerShell traite. L'arrêt a été ajouté en propageant ce champ. Avant <code>Start-VM</code>, la fonction <code>Repair-VmNetworkAdapterSwitch</code> corrige les problèmes de commutateur virtuel.</p>
+            </li>
+            <li>
+              <h3>Sécuriser l'accès</h3>
+              <p>Mise en place d'une authentification à compte unique (<code>auth.php</code> et <code>config.php</code>), sur le réseau interne. Elle remplace une première approche par AD/LDAP : le compte unique est plus simple à déployer.</p>
+            </li>
+            <li>
+              <h3>Organiser et documenter</h3>
+              <p>Le projet est limité à 8 fichiers de référence, nommés en français (dossiers <code>integrations/</code> et <code>ressources/</code>). Rédaction d'un guide de déploiement de A à Z, corrigé au fil des essais : IIS, permissions des dossiers, prérequis WMI et pare-feu, HTTPS.</p>
+            </li>
+          </ol>
         </section>
 
         <section id="difficultes">
@@ -110,15 +229,6 @@
           </dl>
         </section>
 
-        <section id="choix">
-          <h2>Choix techniques</h2>
-          <ul>
-            <li>Première version : une interface PHP sur IIS qui appelle PowerShell à la demande.</li>
-            <li>Authentification par un compte unique (bcrypt), plus simple à déployer.</li>
-            <li>Jeu de 8 fichiers de référence (JSON), nommés en français.</li>
-          </ul>
-        </section>
-
         <section id="livrables">
           <h2>Livrables</h2>
           <ul>
@@ -130,7 +240,7 @@
              Attention : site public, masquez tout nom de serveur, adresse IP ou donnée de l'entreprise.
         <section id="captures">
           <h2>Captures d'écran</h2>
-          <p><img src="assets/img/dashboard-1.png" alt="Description de la capture" style="max-width:100%;border-radius:12px"></p>
+          <p><img src="assets/img/dashboard-1.png" alt="Description de la capture" style="max-width:100%;border-radius:14px"></p>
         </section>
         -->
 

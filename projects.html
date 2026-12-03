@@ -6,9 +6,10 @@
   <title>Projets, Pierre Barrat</title>
   <meta name="description" content="Les projets réalisés par Pierre Barrat dans le cadre du BTS SIO option SISR.">
   <meta name="theme-color" content="#F2F5F8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0C1621" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0A121C" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,27 +24,43 @@
         <li><a href="index.html#skills">Compétences</a></li>
         <li><a href="projects.html" aria-current="page">Projets</a></li>
         <li><a href="index.html#veille">Veille</a></li>
+        <li><a href="synthese.html">Synthèse</a></li>
         <li><a href="index.html#contact">Contact</a></li>
+        <li data-cv hidden>
+          <a class="btn-nav" href="cv.pdf" download="CV-Pierre-Barrat.pdf">
+            CV
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+          </a>
+        </li>
       </ul>
     </div>
   </header>
 
   <main id="main">
-    <div class="wrap page-head">
-      <a class="back" href="index.html">Retour à l'accueil</a>
-      <h1>Projets</h1>
-      <p class="lead">Les réalisations menées pendant le BTS SIO option SISR.</p>
+    <div class="wrap" style="padding-top:16px">
+      <div class="panel page-panel">
+        <a class="back" href="index.html">Retour à l'accueil</a>
+        <h1>Projets</h1>
+        <p class="lead" style="margin:0">Les réalisations menées pendant le BTS SIO option SISR.</p>
+      </div>
     </div>
 
-    <div class="wrap" style="padding-bottom:96px">
-      <div class="projects">
-        <article class="project">
+    <div class="wrap" style="padding-top:16px">
+      <article class="panel project-feature reveal">
+        <div>
           <h3><a href="projet-dashboard-hyperv.html">Dashboard de gestion de cluster Hyper-V</a></h3>
           <p>Interface web interne pour suivre l'état des machines virtuelles de tous les nœuds du cluster et les démarrer ou les arrêter à distance.</p>
-          <p class="stack">PowerShell, PHP, IIS, Hyper-V</p>
-        </article>
-        <!-- Pour ajouter un projet : copiez le bloc <article> ci-dessus. -->
-      </div>
+          <ul class="tags"><li>PowerShell</li><li>PHP</li><li>IIS</li><li>Hyper-V</li></ul>
+          <span class="pill">Lire l'étude du projet <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </div>
+        <div class="cells" aria-hidden="true">
+          <i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i>
+          <i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="w"></i><i class="on"></i><i class="on"></i><i class="on"></i>
+          <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i>
+          <i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i>
+        </div>
+      </article>
+      <!-- Pour ajouter un projet : copiez le bloc <article> ci-dessus. -->
     </div>
   </main>
 

@@ -4,11 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pierre Barrat, étudiant en BTS SIO option SISR</title>
-  <meta name="description" content="Pierre Barrat, étudiant en BTS SIO option SISR à INGETIS : réseau, administration Windows Server, virtualisation Hyper-V et PowerShell.">
+  <meta name="description" content="Pierre Barrat, étudiant en BTS SIO option SISR à INGETIS : réseau, Windows Server, Linux, virtualisation Hyper-V et PowerShell.">
   <meta name="theme-color" content="#F2F5F8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0C1621" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0A121C" media="(prefers-color-scheme: dark)">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js')</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,10 +24,15 @@
         <li><a href="#skills">Compétences</a></li>
         <li><a href="#projects">Projets</a></li>
         <li><a href="#veille">Veille</a></li>
+        <li><a href="synthese.html">Synthèse</a></li>
         <li><a href="#contact">Contact</a></li>
-        <!-- CV : déposez votre PDF dans assets/cv/cv.pdf, puis retirez les marques de commentaire ci-dessous
-        <li><a href="assets/cv/cv.pdf">CV</a></li>
-        -->
+        <!-- Ce bouton apparaît tout seul dès que le fichier cv.pdf est déposé à la racine du dépôt -->
+        <li data-cv hidden>
+          <a class="btn-nav" href="cv.pdf" download="CV-Pierre-Barrat.pdf">
+            CV
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+          </a>
+        </li>
       </ul>
     </div>
   </header>
@@ -34,124 +40,132 @@
   <main id="main">
 
     <section class="hero" id="top">
-      <div class="wrap hero-grid">
-        <div>
-          <h1><span>Pierre</span> <span>Barrat</span></h1>
+      <div class="wrap">
+        <div class="panel hero-panel">
           <p class="role">Étudiant en BTS SIO, option SISR</p>
+          <h1>Pierre Barrat</h1>
           <p class="intro">Je sais gérer des tâches réseau et développer des outils internes.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="#projects">Voir mes projets</a>
-            <a class="btn" href="#contact">Me contacter</a>
+            <a class="btn btn-light" href="#projects">Voir mes projets</a>
+            <a class="btn btn-ghost" href="#contact">Me contacter</a>
+            <a class="btn btn-ghost" href="cv.pdf" download="CV-Pierre-Barrat.pdf" data-cv hidden>
+              Télécharger mon CV
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+            </a>
           </div>
-        </div>
 
-        <div aria-hidden="true">
-          <div class="cluster">
-            <div class="node">
-              <b>Nœud 1</b>
-              <div class="vms">
-                <i class="on" style="--i:0"></i><i class="on" style="--i:2"></i><i class="off"></i><i class="on" style="--i:5"></i><i class="on" style="--i:7"></i><i class="on" style="--i:9"></i>
-              </div>
-            </div>
-            <div class="node">
-              <b>Nœud 2</b>
-              <div class="vms">
-                <i class="on" style="--i:1"></i><i class="on" style="--i:4"></i><i class="warn"></i><i class="on" style="--i:8"></i>
-              </div>
-            </div>
-            <div class="node">
-              <b>Nœud 3</b>
-              <div class="vms">
-                <i class="on" style="--i:3"></i><i class="on" style="--i:6"></i><i class="on" style="--i:10"></i><i class="off"></i><i class="on" style="--i:11"></i><i class="on" style="--i:12"></i><i class="on" style="--i:13"></i><i class="on" style="--i:14"></i><i class="off"></i><i class="on" style="--i:15"></i><i class="on" style="--i:16"></i><i class="on" style="--i:17"></i>
-              </div>
-            </div>
+          <!-- Bandeau des technologies (décoratif, les compétences sont détaillées plus bas) -->
+          <div class="ticker" aria-hidden="true">
+            <ul class="ticker-track">
+              <li>Windows Server</li><li>Linux</li><li>Hyper-V</li><li>Active Directory</li><li>PowerShell</li><li>SQL</li><li>PHP</li><li>IIS</li>
+              <li>Windows Server</li><li>Linux</li><li>Hyper-V</li><li>Active Directory</li><li>PowerShell</li><li>SQL</li><li>PHP</li><li>IIS</li>
+            </ul>
           </div>
-          <p class="cluster-note">Schéma illustratif : des machines virtuelles réparties sur les nœuds d'un cluster.</p>
         </div>
       </div>
     </section>
 
     <section class="section" id="about">
-      <div class="wrap section-grid">
-        <h2>À propos</h2>
-        <div class="section-body">
-          <p class="lead">Passionné d'informatique depuis l'enfance, j'ai appris à me servir d'un ordinateur grâce au PC familial, puis j'ai monté mon propre PC.</p>
-          <p>À force d'essais et de beaucoup d'erreurs, en réseau comme en code, j'ai acquis des compétences qui m'ont décidé à en faire mes études. Je prépare aujourd'hui le BTS SIO option SISR.</p>
-
-          <dl class="rows facts" style="margin-top:36px">
-            <div><dt>Formation</dt><dd>BTS SIO option SISR</dd></div>
-            <div><dt>Établissement</dt><dd>INGETIS</dd></div>
-            <div><dt>Promotion</dt><dd>2025–2027</dd></div>
-            <div><dt>Stage</dt><dd>Bluecrest (1<sup>er</sup>&nbsp;stage)</dd></div>
-            <div><dt>Localisation</dt><dd>Île-de-France</dd></div>
-          </dl>
+      <div class="wrap">
+        <div class="section-head reveal"><h2>À propos</h2></div>
+        <div class="bento">
+          <div class="tile span-7 reveal">
+            <p class="lead">Passionné d'informatique depuis l'enfance, j'ai appris à me servir d'un ordinateur grâce au PC familial, puis j'ai monté mon propre PC.</p>
+            <p>À force d'essais et de beaucoup d'erreurs, en réseau comme en code, j'ai acquis des compétences qui m'ont décidé à en faire mes études. Je prépare aujourd'hui le BTS SIO option SISR.</p>
+          </div>
+          <div class="span-5 facts-grid">
+            <div class="tile fact wide reveal" style="--d:1"><span>Formation</span><strong>BTS SIO option SISR</strong></div>
+            <div class="tile fact reveal" style="--d:2"><span>Établissement</span><strong>INGETIS</strong></div>
+            <div class="tile fact reveal" style="--d:3"><span>Promotion</span><strong>2025–2027</strong></div>
+            <div class="tile fact reveal" style="--d:4"><span>Stage</span><strong>Bluecrest</strong></div>
+            <div class="tile fact reveal" style="--d:5"><span>Localisation</span><strong>Île-de-France</strong></div>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="skills">
-      <div class="wrap section-grid">
-        <h2>Compétences</h2>
-        <div class="section-body">
-          <dl class="rows">
-            <div><dt>Systèmes et virtualisation</dt><dd>Windows Server, Hyper-V, cluster de basculement, Active Directory</dd></div>
-            <div><dt>Scripting et automatisation</dt><dd>PowerShell, tâches planifiées, runspace pools, JSON</dd></div>
-            <div><dt>Web et outils internes</dt><dd>PHP, IIS, HTML et CSS, authentification (bcrypt)</dd></div>
-            <!-- Pour ajouter une ligne (par exemple réseau et sécurité), copiez la ligne ci-dessous :
-            <div><dt>Réseau et sécurité</dt><dd>Vos compétences, séparées par des virgules</dd></div>
-            -->
-          </dl>
+      <div class="wrap">
+        <div class="section-head reveal"><h2>Compétences</h2></div>
+        <div class="bento skills">
+          <div class="tile span-4 reveal">
+            <div class="icon-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></div>
+            <h3>Systèmes et virtualisation</h3>
+            <ul class="tags">
+              <li>Windows Server</li><li>Linux</li><li>Hyper-V</li><li>Cluster de basculement</li><li>Active Directory</li>
+            </ul>
+          </div>
+          <div class="tile span-4 reveal" style="--d:1">
+            <div class="icon-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 17 6-6-6-6M12 19h8"/></svg></div>
+            <h3>Scripting et automatisation</h3>
+            <ul class="tags">
+              <li>PowerShell</li><li>Tâches planifiées</li><li>Runspace pools</li><li>JSON</li>
+            </ul>
+          </div>
+          <div class="tile span-4 reveal" style="--d:2">
+            <div class="icon-box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+            <h3>Web et outils internes</h3>
+            <ul class="tags">
+              <li>PHP</li><li>SQL</li><li>IIS</li><li>HTML et CSS</li><li>Authentification</li>
+            </ul>
+          </div>
+          <!-- Pour ajouter un bloc (par exemple réseau et sécurité), copiez un bloc ci-dessus et changez l'icône, le titre et les mots. -->
         </div>
       </div>
     </section>
 
     <section class="section" id="projects">
-      <div class="wrap section-grid">
-        <h2>Projets</h2>
-        <div class="section-body">
-          <div class="projects">
-            <article class="project">
-              <h3><a href="projet-dashboard-hyperv.html">Dashboard de gestion de cluster Hyper-V</a></h3>
-              <p>Interface web interne pour suivre l'état des machines virtuelles de tous les nœuds du cluster et les démarrer ou les arrêter à distance.</p>
-              <p class="stack">PowerShell, PHP, IIS, Hyper-V</p>
-            </article>
-            <!-- Pour ajouter un projet : copiez le bloc <article> ci-dessus, changez le texte et le lien,
-                 puis dupliquez la page projet-dashboard-hyperv.html sous un autre nom. -->
+      <div class="wrap">
+        <div class="section-head reveal"><h2>Projets</h2></div>
+        <article class="panel project-feature reveal">
+          <div>
+            <h3><a href="projet-dashboard-hyperv.html">Dashboard de gestion de cluster Hyper-V</a></h3>
+            <p>Interface web interne pour suivre l'état des machines virtuelles de tous les nœuds du cluster et les démarrer ou les arrêter à distance.</p>
+            <ul class="tags"><li>PowerShell</li><li>PHP</li><li>IIS</li><li>Hyper-V</li></ul>
+            <span class="pill">Lire l'étude du projet <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
           </div>
-          <a class="more-link" href="projects.html">Tous les projets</a>
-        </div>
+          <div class="cells" aria-hidden="true">
+            <i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i>
+            <i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="w"></i><i class="on"></i><i class="on"></i><i class="on"></i>
+            <i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i>
+            <i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i>
+          </div>
+        </article>
+        <!-- Pour ajouter un projet : dupliquez la page projet-dashboard-hyperv.html sous un autre nom,
+             puis copiez ce bloc <article> et changez le texte et le lien. -->
       </div>
     </section>
 
     <section class="section" id="veille">
-      <div class="wrap section-grid">
-        <h2>Veille technologique</h2>
-        <div class="section-body">
-          <p class="empty">Mes sources et mes fiches de veille seront publiées ici.</p>
-          <!-- Pour ajouter une fiche, remplacez la ligne ci-dessus par un bloc de ce type :
-          <div class="projects">
-            <article class="project">
-              <h3>Titre de la fiche</h3>
-              <p>Résumé en une ou deux phrases.</p>
-              <p class="stack">Date, source</p>
-            </article>
-          </div>
-          -->
+      <div class="wrap">
+        <div class="section-head reveal"><h2>Veille technologique</h2></div>
+        <div class="tile empty reveal">
+          <p>Mes sources et mes fiches de veille seront publiées ici.</p>
         </div>
+        <!-- Pour ajouter une fiche, remplacez le bloc ci-dessus par :
+        <div class="tile reveal">
+          <h3>Titre de la fiche</h3>
+          <p>Résumé en une ou deux phrases. Date, source.</p>
+        </div>
+        -->
       </div>
     </section>
 
     <section class="section" id="contact">
-      <div class="wrap section-grid">
-        <h2>Contact</h2>
-        <div class="section-body">
+      <div class="wrap">
+        <div class="panel cta reveal">
+          <h2>Contact</h2>
           <a class="mail" href="mailto:pierre.barrat.ma@gmail.com">pierre.barrat.ma@gmail.com</a>
-          <ul class="contact-links">
-            <li><a href="https://github.com/Pierre-Barrat">GitHub</a></li>
+          <div class="actions">
+            <a class="btn btn-ghost" href="https://github.com/Pierre-Barrat">GitHub</a>
             <!-- LinkedIn : remplacez l'adresse puis retirez les marques de commentaire
-            <li><a href="https://www.linkedin.com/in/votre-profil">LinkedIn</a></li>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/votre-profil">LinkedIn</a>
             -->
-          </ul>
+            <a class="btn btn-light" href="cv.pdf" download="CV-Pierre-Barrat.pdf" data-cv hidden>
+              Télécharger mon CV
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
