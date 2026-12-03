@@ -1,1 +1,77 @@
-{"updated": null, "items": []}
+{
+  "updated": "2026-12-03T09:04:52.584988+00:00",
+  "items": [
+    {
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "source": "BleepingComputer",
+      "date": "2026-12-03T07:25:58+00:00"
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News",
+      "date": "2026-12-02T06:22:12+00:00"
+    },
+    {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "source": "BleepingComputer",
+      "date": "2026-12-01T20:35:25+00:00"
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "source": "The Hacker News",
+      "date": "2026-12-01T06:20:22+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-11-30T00:00:00+00:00"
+    },
+    {
+      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
+      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+      "source": "The Hacker News",
+      "date": "2026-11-27T11:49:34+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Office (25 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1620/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-11-25T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Microsoft Sharepoint (22 juillet 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-008/",
+      "source": "CERT-FR (alertes)",
+      "date": "2026-07-22T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans WordPress (20 juillet 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-007/",
+      "source": "CERT-FR (alertes)",
+      "date": "2026-07-20T00:00:00+00:00"
+    },
+    {
+      "title": "[Màj] Vulnérabilité dans Microsoft Exchange Server (15 mai 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-005/",
+      "source": "CERT-FR (alertes)",
+      "date": "2026-05-15T00:00:00+00:00"
+    },
+    {
+      "title": "[MàJ] Multiples vulnérabilités dans Microsoft SharePoint (21 juillet 2025)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-010/",
+      "source": "CERT-FR (alertes)",
+      "date": "2025-07-21T00:00:00+00:00"
+    }
+  ]
+}
