@@ -178,6 +178,9 @@ code {
 .btn-ghost { color: #fff; border-color: rgba(255, 255, 255, 0.32); }
 .btn-ghost:hover { border-color: #fff; background: rgba(255, 255, 255, 0.08); }
 .btn:focus-visible { outline-color: #fff; }
+.btn-dl { background: var(--accent); color: var(--accent-ink); }
+.btn-dl:hover { filter: brightness(1.1); }
+.btn-dl:focus-visible { outline-color: var(--accent); }
 
 /* ---------- Blocs sombres : en-tête, projet, contact ---------- */
 .panel {
@@ -216,7 +219,6 @@ code {
   letter-spacing: -0.05em;
 }
 .role { margin: 0 0 18px; color: var(--panel-accent); font: 600 clamp(1.05rem, 2vw, 1.3rem)/1.35 var(--sans); }
-.intro { max-width: 36ch; margin: 0; color: var(--panel-ink-2); font-size: 1.25rem; }
 
 /* Démonstration interactive du dashboard */
 .demo {

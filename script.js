@@ -137,7 +137,7 @@ if (!reduced && window.matchMedia && window.matchMedia('(hover: hover)').matches
   }).then(function (data) {
     if (!data || !data.items || !data.items.length) return;
     list.textContent = '';
-    data.items.slice(0, 12).forEach(function (it) {
+    data.items.slice(0, 4).forEach(function (it) {
       if (!/^https?:\/\//i.test(it.url || '')) return;
       var li = document.createElement('li'); li.className = 'tile veille-item';
       var a = document.createElement('a'); a.href = it.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
