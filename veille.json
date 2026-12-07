@@ -1,1 +1,89 @@
-{"updated": null, "items": []}
+{
+  "updated": "2026-12-07T20:29:58.389130+00:00",
+  "items": [
+    {
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T09:34:17+00:00"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T08:30:41+00:00"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
+      "date": "2026-12-07T06:16:21+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "source": "CERT-FR (alertes)",
+      "date": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T05:51:09+00:00"
+    },
+    {
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-04T07:08:57+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Azure (04 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "The Hacker News",
+      "date": "2026-12-03T14:13:09+00:00"
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News",
+      "date": "2026-12-02T06:22:12+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Microsoft Sharepoint (22 juillet 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-008/",
+      "source": "CERT-FR (alertes)",
+      "date": "2026-07-22T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans WordPress (20 juillet 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-007/",
+      "source": "CERT-FR (alertes)",
+      "date": "2026-07-20T00:00:00+00:00"
+    },
+    {
+      "title": "[Màj] Vulnérabilité dans Microsoft Exchange Server (15 mai 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-005/",
+      "source": "CERT-FR (alertes)",
+      "date": "2026-05-15T00:00:00+00:00"
+    },
+    {
+      "title": "[MàJ] Multiples vulnérabilités dans Microsoft SharePoint (21 juillet 2025)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2025-ALE-010/",
+      "source": "CERT-FR (alertes)",
+      "date": "2025-07-21T00:00:00+00:00"
+    }
+  ]
+}
