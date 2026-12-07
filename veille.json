@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-06T15:27:42.629396+00:00",
+  "updated": "2026-12-07T18:54:13.920426+00:00",
   "items": [
+    {
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T09:34:17+00:00"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-07T08:30:41+00:00"
+    },
+    {
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "source": "The Hacker News",
+      "date": "2026-12-07T06:16:21+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "source": "CERT-FR (alertes)",
+      "date": "2026-12-07T00:00:00+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-12-07T00:00:00+00:00"
+    },
     {
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
       "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
