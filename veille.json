@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-07T20:29:58.389130+00:00",
+  "updated": "2026-12-08T17:57:14.651553+00:00",
   "items": [
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News",
+      "date": "2026-12-08T06:10:57+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Windows (08 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1690/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-12-08T00:00:00+00:00"
+    },
     {
       "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
