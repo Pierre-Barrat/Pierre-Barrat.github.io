@@ -1,6 +1,66 @@
 {
-  "updated": "2026-12-10T22:15:45.649862+00:00",
+  "updated": "2026-12-11T23:07:28.733985+00:00",
   "items": [
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T17:09:20+00:00"
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "date": "2026-12-11T13:37:18+00:00"
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "The Hacker News",
+      "date": "2026-12-11T12:00:03+00:00"
+    },
+    {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "The Hacker News",
+      "date": "2026-12-11T09:19:37+00:00"
+    },
+    {
+      "title": "Microsoft confirms Windows Hello issues after December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "source": "BleepingComputer",
+      "date": "2026-12-11T08:23:15+00:00"
+    },
+    {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "The Hacker News",
+      "date": "2026-12-11T05:03:54+00:00"
+    },
+    {
+      "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+      "source": "CERT-FR (avis)",
+      "date": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "BleepingComputer",
+      "date": "2026-12-10T23:15:51+00:00"
+    },
     {
       "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
@@ -104,7 +164,7 @@
       "date": "2026-12-09T06:22:36+00:00"
     },
     {
-      "title": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+      "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "source": "CERT-FR (alertes)",
       "date": "2026-12-09T00:00:00+00:00"
@@ -120,66 +180,6 @@
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
       "source": "CERT-FR (avis)",
       "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft .Net (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Office (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Microsoft (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-      "source": "BleepingComputer",
-      "date": "2026-12-08T20:55:48+00:00"
-    },
-    {
-      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-      "source": "BleepingComputer",
-      "date": "2026-12-08T19:55:16+00:00"
-    },
-    {
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-      "source": "The Hacker News",
-      "date": "2026-12-08T06:10:57+00:00"
     }
   ]
 }
