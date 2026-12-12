@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-11T23:07:28.733985+00:00",
+  "updated": "2026-12-12T21:53:07.597705+00:00",
   "items": [
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "date": "2026-12-12T10:10:06+00:00"
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "date": "2026-12-12T09:44:28+00:00"
+    },
     {
       "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
       "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
@@ -167,18 +179,6 @@
       "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
       "source": "CERT-FR (alertes)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Edge (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-09T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
-      "source": "CERT-FR (avis)",
       "date": "2026-12-09T00:00:00+00:00"
     }
   ]
