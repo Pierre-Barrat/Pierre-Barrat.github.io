@@ -1,9 +1,39 @@
 {
-  "updated": "2026-12-16T02:06:20.390966+00:00",
+  "updated": "2026-12-16T16:55:35.400481+00:00",
   "items": [
+    {
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T15:28:51+00:00"
+    },
+    {
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T10:54:04+00:00"
+    },
+    {
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T08:29:14+00:00"
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-16T05:46:48+00:00"
+    },
     {
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
       "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "source": "BleepingComputer",
+      "date": "2026-12-15T16:18:25+00:00"
+    },
+    {
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
       "source": "BleepingComputer",
       "date": "2026-12-15T16:18:25+00:00"
     },
@@ -150,36 +180,6 @@
       "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
       "source": "The Hacker News",
       "date": "2026-12-11T05:03:54+00:00"
-    },
-    {
-      "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Microsoft (11 décembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
-      "source": "CERT-FR (avis)",
-      "date": "2026-12-11T00:00:00+00:00"
-    },
-    {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "date": "2026-12-10T23:15:51+00:00"
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "date": "2026-12-10T20:18:19+00:00"
     }
   ]
 }
