@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-16T16:55:35.400481+00:00",
+  "updated": "2026-12-17T12:43:14.239934+00:00",
   "items": [
+    {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T12:21:42+00:00"
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T11:19:46+00:00"
+    },
     {
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
@@ -168,18 +180,6 @@
       "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
       "source": "The Hacker News",
       "date": "2026-12-11T09:19:37+00:00"
-    },
-    {
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T08:23:15+00:00"
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T05:03:54+00:00"
     }
   ]
 }
