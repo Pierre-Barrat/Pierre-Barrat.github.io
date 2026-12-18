@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-17T12:43:14.239934+00:00",
+  "updated": "2026-12-18T12:20:17.443630+00:00",
   "items": [
+    {
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18T05:18:19+00:00"
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "date": "2026-12-17T15:01:11+00:00"
+    },
     {
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
@@ -168,18 +180,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
       "source": "The Hacker News",
       "date": "2026-12-11T13:37:18+00:00"
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T12:00:03+00:00"
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T09:19:37+00:00"
     }
   ]
 }
