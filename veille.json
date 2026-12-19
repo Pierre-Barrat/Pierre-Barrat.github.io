@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-18T12:20:17.443630+00:00",
+  "updated": "2026-12-19T11:44:23.460393+00:00",
   "items": [
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18T17:45:31+00:00"
+    },
     {
       "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
@@ -174,12 +180,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
       "source": "BleepingComputer",
       "date": "2026-12-11T17:09:20+00:00"
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "source": "The Hacker News",
-      "date": "2026-12-11T13:37:18+00:00"
     }
   ]
 }
