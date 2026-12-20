@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-19T11:44:23.460393+00:00",
+  "updated": "2026-12-20T11:51:55.987774+00:00",
   "items": [
+    {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer",
+      "date": "2026-12-19T15:26:32+00:00"
+    },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
       "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
@@ -174,12 +180,6 @@
       "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
       "source": "The Hacker News",
       "date": "2026-12-12T09:44:28+00:00"
-    },
-    {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "source": "BleepingComputer",
-      "date": "2026-12-11T17:09:20+00:00"
     }
   ]
 }
