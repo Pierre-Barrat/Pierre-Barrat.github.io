@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-23T13:27:11.901507+00:00",
+  "updated": "2026-12-24T13:34:24.511792+00:00",
   "items": [
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "date": "2026-12-24T10:50:25+00:00"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "date": "2026-12-24T06:32:03+00:00"
+    },
     {
       "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
       "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
@@ -168,18 +180,6 @@
       "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
       "source": "The Hacker News",
       "date": "2026-12-14T15:37:39+00:00"
-    },
-    {
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "source": "BleepingComputer",
-      "date": "2026-12-14T15:01:11+00:00"
-    },
-    {
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "source": "BleepingComputer",
-      "date": "2026-12-14T14:04:56+00:00"
     }
   ]
 }
