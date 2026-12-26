@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-25T13:25:19.416206+00:00",
+  "updated": "2026-12-26T12:43:37.078891+00:00",
   "items": [
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25T18:28:52+00:00"
+    },
     {
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
       "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -174,12 +180,6 @@
       "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
       "source": "BleepingComputer",
       "date": "2026-12-14T16:36:17+00:00"
-    },
-    {
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "source": "The Hacker News",
-      "date": "2026-12-14T15:37:39+00:00"
     }
   ]
 }
